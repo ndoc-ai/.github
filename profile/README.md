@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndoc-ai/.github/main/assets/logo-light.png">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndoc-ai/.github/main/assets/logo-dark.png">
-      <img src="https://raw.githubusercontent.com/ndoc-ai/.github/main/assets/logo-dark.png" alt="ndoc logo" width="88" height="88">
+      <img src="https://raw.githubusercontent.com/ndoc-ai/.github/main/assets/logo-dark.png" alt="ndoc logo" width="60" height="60">
     </picture>
   </a>
   <h1>ndoc</h1>
