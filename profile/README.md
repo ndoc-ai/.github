@@ -6,7 +6,7 @@
       <img src="https://raw.githubusercontent.com/ndoc-ai/.github/main/assets/logo-dark.png" alt="ndoc logo" width="50" height="50">
     </picture>
   </a>
-  <h1>ndoc</h1>
+  <h1>ndoc.ai</h1>
   <p><strong>The office suite, reimagined for AI.</strong></p>
   <p><a href="https://ndoc.ai">Explore ndoc.ai</a></p>
 </div>
