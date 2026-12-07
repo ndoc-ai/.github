@@ -1,61 +1,69 @@
-# ndoc.ai
+<div align="center">
+  <a href="https://ndoc.ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndoc-ai/.github/main/assets/logo-light.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndoc-ai/.github/main/assets/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/ndoc-ai/.github/main/assets/logo-dark.png" alt="ndoc logo" width="88" height="88">
+    </picture>
+  </a>
+  <h1>ndoc</h1>
+  <p><strong>The office suite, reimagined for AI.</strong></p>
+  <p><a href="https://ndoc.ai">Explore ndoc.ai</a></p>
+</div>
 
-**The office suite, reimagined for AI.**
+---
 
-[**Explore ndoc.ai**](https://ndoc.ai)
+ndoc is the office suite reimagined for AI: your data, quant analysis, written argument, live slides, dashboards, and mini-apps living together in one ndoc you build with AI and your team.
 
-ndoc is an AI-native workspace that brings data, quantitative analysis, written documents, live presentations, interactive dashboards, and mini-apps together in a single, self-contained file that you build with AI and your team.
-
-Rather than adding AI to traditional office formats, we're building a new medium for human–AI collaboration, designed from the ground up around open, interoperable technologies.
+Rather than bolting AI onto legacy office files, ndoc is designed from first principles as a unified medium for human–AI collaboration.
 
 ## One ndoc, four connected surfaces
 
 | Surface | Description |
 | --- | --- |
-| **Stage** | Interactive dashboards, data visualizations, simulations, calculators, and functional mini-apps. |
-| **Slides** | Live presentations with custom themes, interactive controls, and data-backed content. |
-| **Narrative** | Documents, reports, and research papers with rich formatting, LaTeX math, citations, and figures linked to their underlying computations. |
-| **Model** | Datasets and Python analysis, organized as a visual dependency graph with inspectable tables and scripts. |
+| **Stage** | Interactive experiences for exploring results, including dashboards, simulations, and mini-apps. |
+| **Slides** | Live, data-backed presentations for sharing work in meetings and reviews. |
+| **Narrative** | Publication-grade written work with prose, tables, LaTeX math, citations, and figures linked to their computations. |
+| **Model** | The underlying datasets and Python analysis, with inspectable tables, scripts, and dependency graphs. |
 
-These surfaces share the same underlying project state. When an assumption changes, AI can rerun the analysis and update the related content within the same ndoc.
+These surfaces share the same project state, so when assumptions change, the analysis and the related content can update together in the same ndoc.
 
 ## Built from first principles
 
-- **AI-native component formats:** Markdown for narrative, React and TypeScript for interactive experiences and slides, Python for quantitative analysis, Parquet and SQL for data, and JSON for themes and metadata.
-- **Traceable results:** Inspect the Python run and datasets behind linked numbers and figures.
-- **Built-in context and memory:** Each ndoc carries its own purpose, audience, tone, and custom instructions, alongside document-, personal-, and workspace-level memory.
-- **Collaborative workflows:** Work together on shared drafts with anchored comments, tasks, named versions, and role-based sharing permissions.
-- **Interactive sharing:** Let readers explore scenarios, inspect calculations, and ask AI questions grounded in the work itself.
-- **Sandboxed execution:** Interactive Stage code and Python analysis run in isolated, network-free environments.
+- **AI-native formats:** Markdown, React, Python, Parquet, and JSON.
+- **Traceable results:** Numbers and figures can be traced back to the run and data that produced them.
+- **Built-in context:** Every ndoc carries its own Purpose, Audience, Tone, and Custom Instructions.
+- **Three-level memory:** ndoc can remember conventions at the ndoc, personal, and workspace levels.
+- **Collaborative workflows:** Shared drafts, anchored comments, tasks, named versions, and governed sharing.
+- **Interactive sharing:** Readers can explore scenarios, inspect calculations, and ask AI questions grounded in the work itself.
+- **Safe by design:** Stage code and Python analysis run in isolated, network-free environments.
 
 ## The `.ndoc.html` format
 
-An ndoc can be exported as a single, self-contained `.ndoc.html` file for interactive offline use in a browser and re-imported into ndoc.ai.
-
-The format brings data, code, narrative, slides, and interactive experiences together using open component formats, so the work is not tied to a collection of proprietary office files.
+Every ndoc can be exported as a single, self-contained `.ndoc.html` file for interactive offline viewing and clean re-import into ndoc.ai.
 
 ## Connect your AI agent
 
-ndoc supports the **Model Context Protocol (MCP)**, allowing external AI agents to connect to authorized ndoc workspaces.
+ndoc works with AI agents such as Claude, ChatGPT, and Gemini through MCP.
 
 **Remote MCP endpoint:** `https://ndoc.ai/mcp`
 
-Claude Code:
+### Claude Code
 
-```sh
+```bash
 claude mcp add --transport http ndoc https://ndoc.ai/mcp
 ```
 
-Codex:
+### Codex
 
-```sh
+```bash
 codex mcp add ndoc --url https://ndoc.ai/mcp
 codex mcp login ndoc
 ```
 
-Gemini CLI:
+### Gemini CLI
 
-```sh
+```bash
 gemini mcp add --transport http ndoc https://ndoc.ai/mcp
 ```
 
@@ -63,8 +71,6 @@ Then run `/mcp auth ndoc` inside Gemini CLI.
 
 ## Our mission
 
-We want to remove the glue work between tools, so people can spend less time keeping files in sync and more time exploring ideas, analyzing data, and sharing their work.
+ndoc exists to remove the glue work between tools, so people can spend less time stitching files together and more time thinking, analyzing, and sharing their work.
 
 **Think with AI, not just prompt it.**
-
-[**Get started at ndoc.ai**](https://ndoc.ai)
