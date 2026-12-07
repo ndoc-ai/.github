@@ -1,4 +1,4 @@
-# ndoc
+# ndoc.ai
 
 **The office suite, reimagined for AI.**
 
