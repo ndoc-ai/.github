@@ -13,7 +13,7 @@
 
 ---
 
-ndoc is the office suite reimagined for AI: your data, quant analysis, written argument, live slides, dashboards, and mini-apps living together in one ndoc you build with AI and your team.
+ndoc.ai is the office suite reimagined for AI: your data, quant analysis, written argument, live slides, dashboards, and mini-apps living together in one ndoc you build with AI and your team.
 
 Rather than bolting AI onto legacy office files, ndoc is designed from first principles as a unified medium for human–AI collaboration.
 
@@ -74,3 +74,23 @@ Then run `/mcp auth ndoc` inside Gemini CLI.
 ndoc exists to remove the glue work between tools, so people can spend less time stitching files together and more time thinking, analyzing, and sharing their work.
 
 **Think with AI, not just prompt it.**
+
+## Explore ndocs on ndoc Crafts
+
+On [ndoc Crafts](https://crafts.ndoc.ai/) you can discover interactive Stages made with ndoc and shared by the community: dashboards, models, decks, and mini-apps. Explore a Stage, then open the ndoc behind it.
+
+**Explore at [crafts.ndoc.ai](https://crafts.ndoc.ai/).**
+
+---
+
+**Useful links:**
+- [What is ndoc](https://ndoc.ai/)
+- [Blog](https://ndoc.ai/s/01a1f492-eb98-7212-88ef-5bc7231eab49)
+- [Crafts](https://crafts.ndoc.ai)
+- [Linkedin](https://www.linkedin.com/company/ndoc-ai)
+
+---
+
+**ndoc.ai is committed to open-sourcing the ndoc format. It is not open source yet.*
+
+[Privacy](https://ndoc.ai/s/01a15c93-adeb-70f5-b3e9-2f9fe8e14b40) · [Terms](http://ndoc.ai/s/01a15cb3-13c7-70e8-be7e-5d33424d2252)
